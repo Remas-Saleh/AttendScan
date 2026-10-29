@@ -8,9 +8,9 @@
 - The color contrast in the class diagram needs improvement.
 
 # Required Changes
--  Correct the errors in the use case diagram.
--  Create and add the use case table.
--  Improve the color contrast in the class diagram.
+- [ ] Correct the errors in the use case diagram.
+- [ ] Create and add the use case table.
+- [ ] Improve the color contrast in the class diagram.
 
 # Status
 In Progress
