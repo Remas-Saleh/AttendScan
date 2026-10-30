@@ -1,16 +1,16 @@
 # Presentation 2 — Feedback & Revisions
 
 ## Professor's Feedback
+Include the results of the literature review.
 
 ## Required Changes
 
-Change 1: including the results of the Lierature review
-
+Include the results of the literature review.
 
 ## Changes Made
 
--
+-Added the literature review results to the presentation.
 
 ## Status
 
- In Progress
+Completed
