@@ -13,4 +13,4 @@
 -  Improve the color contrast in the class diagram.
 
 # Status
-In Progress
+Completed
