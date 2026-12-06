@@ -7,4 +7,4 @@
 -  Adjust the sizes of the elements in the sequence diagram.
 
 # Status
-In Progress
+Completed
